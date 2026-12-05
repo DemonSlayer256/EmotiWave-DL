@@ -1,0 +1,10 @@
+data/
+*.npy
+*.h5
+*.keras
+__pycache__/
+.venv/
+
+.pytest_cache/
+*.egg-info/
+runs/
